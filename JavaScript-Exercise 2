@@ -1,0 +1,83 @@
+// 1. TODO: Create a function called sum
+function sum(n) {
+  // Check if n is a number and a whole integer without using Number.isInteger() or regex
+  if (typeof n !== "number" || isNaN(n) || n % 1 !== 0) {
+    return "The value passed is not a number";
+  }
+
+  let total = 0;
+  for (let i = 0; i <= n; i++) {
+    total += i;
+  }
+  return total;
+}
+
+console.log(sum(5)); // Output: 15
+console.log(sum("hello")); // Output: "The value passed is not a number"
+
+
+// 2. TODO: Create a function called 'factorial'
+function factorial(num) {
+  let result = 1;
+  for (let i = num; i >= 1; i--) {
+    result *= i;
+  }
+  console.log(result);
+}
+
+factorial(4); // Output: 24
+
+
+// 3. TODO: Create a function called funkyMath
+function funkyMath(a, b, c, d) {
+  if (arguments.length === 2) {
+    // Subtract the first from the second
+    return b - a;
+  } else if (arguments.length === 3) {
+    // Add all 3 numbers together
+    return a + b + c;
+  } else if (arguments.length === 4) {
+    // Add (1st + 2nd) and (3rd + 4th) separately, then divide
+    let firstSum = a + b;
+    let secondSum = c + d;
+    return firstSum / secondSum;
+  }
+}
+
+console.log(funkyMath(2, 10)); // Output: 8
+console.log(funkyMath(1, 2, 3)); // Output: 6
+console.log(funkyMath(8, 2, 3, 5)); // Output: 1.25
+
+
+// 4. TODO: Loop to remove odd numbers, add to a new array, and sort smallest to biggest
+let numbers =;
+let evenNumbers = [];
+
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] % 2 === 0) {
+    evenNumbers.push(numbers[i]);
+  }
+}
+
+// Bonus: Sort from smallest to biggest
+evenNumbers.sort((a, b) => a - b);
+
+console.log(evenNumbers); // Output: [2, 6, 44]
+
+
+// 5. TODO: Create an object called 'me'
+let me = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 25,
+  favouriteColour: "Blue",
+  dreamCar: "Porsche"
+};
+
+// 6. TODO: Add a new property and value of 'favourite food'
+me.favouriteFood = "Pizza";
+
+// 7. TODO: Delete the age property from the object
+delete me.age;
+
+console.log(me);
